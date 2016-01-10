@@ -127,3 +127,6 @@ Roll types:
 * Wisdom (Usually used for magic spells)
 
 Note: Wisdom rolls require a default roll with a value of 15 or above to focus before the can cast a spell and */roll wisdom*
+
+
+Note to all: All of these commands can only be executed from a player. Console commands are not available due to errors from methods.
