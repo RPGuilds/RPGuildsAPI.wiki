@@ -1,2 +1,2 @@
-characters.character.magic.master
-characters.character.race.golem
+    characters.character.magic.master
+    characters.character.race.golem
