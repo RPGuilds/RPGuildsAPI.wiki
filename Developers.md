@@ -2,13 +2,15 @@ First off, you will need to add the RPGuildsAPI as a jar reference and you will 
 
 `imports me.XxXYaJrAbXxX.Characters.DataCollect`
 
-`private JavaPlugin RPGuildsAPI;`
+To collect data, you will need to instantiate the GetData.class file and to do that, in your *Mainclass.class* file, you will need to declare at the top: 
 
-`RPGuildsAPI = me.XxXYaJrAbXxX.Characters.Utilities`
+`private me.XxXYaJrAbXxX.Characters.Utilities pluginRPGuildsAPI;`
 
-To collect data, you will need to instantiate the GetData.class file and to do that, in your *Mainclass.class* file, you will need to declare at the top: `private GetData GetData = new GetData(RPGuildsAPI)`
+`private RPGuildsAPI = pluginRPGuildsAPI.RPGuildsAPI`
 
-This now allows you to call any function within the *GetData.class* file. There are 2 methods you can use in this file; `GetData.get(String PlayerName, String Path)` and `GetData.getDefaultConfig(String Path)`
+`private GetData GetData = new GetData(RPGuildsAPI)`
+
+This now allows you to call any function within the *GetData.class* file as this created an instance of the JavaPlugin in the RPGuildsAPI allowing you to get date from it's configs. There are 2 methods you can use in this file; `GetData.get(String PlayerName, String Path)` and `GetData.getDefaultConfig(String Path)`
 
 This allows you to collect data from the player data files (get method) and also the config file (getDefaultConfig method).
 
