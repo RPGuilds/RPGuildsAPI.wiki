@@ -2,7 +2,11 @@ First off, you will need to add the RPGuildsAPI as a jar reference and you will 
 
 `imports me.XxXYaJrAbXxX.Characters.DataCollect`
 
-To collect data, you will need to instantiate the GetData.class file and to do that, in your *Mainclass.class* file, you will need to declare at the top: `private GetData GetData = new GetData(this)`
+`private JavaPlugin RPGuildsAPI;`
+
+`RPGuildsAPI = me.XxXYaJrAbXxX.Characters.Utilities`
+
+To collect data, you will need to instantiate the GetData.class file and to do that, in your *Mainclass.class* file, you will need to declare at the top: `private GetData GetData = new GetData(RPGuildsAPI)`
 
 This now allows you to call any function within the *GetData.class* file. There are 2 methods you can use in this file; `GetData.get(String PlayerName, String Path)` and `GetData.getDefaultConfig(String Path)`
 
